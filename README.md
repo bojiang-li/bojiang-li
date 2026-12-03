@@ -7,9 +7,11 @@ M.S. ECE, Carnegie Mellon · undergrad at UIUC.
 
 #### Open source
 
+Merged PRs&nbsp; <a href="https://github.com/ai-dynamo/dynamo/pulls?q=is%3Apr+author%3Abojiang-li+is%3Amerged"><img src="https://img.shields.io/github/issues-search?query=repo%3Aai-dynamo%2Fdynamo%20author%3Abojiang-li%20is%3Apr%20is%3Amerged&label=NVIDIA%20Dynamo&style=flat-square&color=8250df" alt="NVIDIA Dynamo: merged PRs"></a> <a href="https://github.com/search?q=org%3Allm-d%20org%3Allm-d-incubation%20author%3Abojiang-li%20is%3Apr%20is%3Amerged&type=pullrequests"><img src="https://img.shields.io/github/issues-search?query=org%3Allm-d%20org%3Allm-d-incubation%20author%3Abojiang-li%20is%3Apr%20is%3Amerged&label=llm-d&style=flat-square&color=8250df" alt="llm-d: merged PRs"></a> <a href="https://github.com/search?q=org%3Avllm-project%20author%3Abojiang-li%20is%3Apr%20is%3Amerged&type=pullrequests"><img src="https://img.shields.io/github/issues-search?query=org%3Avllm-project%20author%3Abojiang-li%20is%3Apr%20is%3Amerged&label=vLLM&style=flat-square&color=8250df" alt="vLLM: merged PRs"></a> <a href="https://github.com/sgl-project/sglang/pulls?q=is%3Apr+author%3Abojiang-li+is%3Amerged"><img src="https://img.shields.io/github/issues-search?query=repo%3Asgl-project%2Fsglang%20author%3Abojiang-li%20is%3Apr%20is%3Amerged&label=SGLang&style=flat-square&color=8250df" alt="SGLang: merged PRs"></a>
+
 **[NVIDIA Dynamo](https://github.com/ai-dynamo/dynamo)**: datacenter-scale distributed inference serving framework
 
-10 merged PRs · credited in the [v1.6.0](https://docs.nvidia.com/dynamo/reference/releases/v1-6-0#open-source-contributions-and-new-contributors) (new contributor) and [v1.7.0](https://docs.nvidia.com/dynamo/reference/releases/v1-7-0#open-source-contributions-and-new-contributors) GA release notes
+Credited in the [v1.6.0](https://docs.nvidia.com/dynamo/reference/releases/v1-6-0#open-source-contributions-and-new-contributors) (new contributor) and [v1.7.0](https://docs.nvidia.com/dynamo/reference/releases/v1-7-0#open-source-contributions-and-new-contributors) GA release notes
 
 | Area | Merged PRs |
 |---|---|
