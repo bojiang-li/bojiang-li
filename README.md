@@ -17,3 +17,7 @@ M.S. ECE, Carnegie Mellon · undergrad at UIUC.
 | **Multimodal / NIXL** | [#15482](https://github.com/ai-dynamo/dynamo/pull/15482) restore NIXL buffers after batch preparation failures<br>[#15498](https://github.com/ai-dynamo/dynamo/pull/15498) prevent ring buffer rewrap over live allocations<br>[#15500](https://github.com/ai-dynamo/dynamo/pull/15500) release resources after failed transfer preparation |
 | **Embedding cache** | [#15497](https://github.com/ai-dynamo/dynamo/pull/15497) avoid scanning all keys during embedding admission |
 | **Operator / container** | [#14922](https://github.com/ai-dynamo/dynamo/pull/14922) discover pull secrets for init containers<br>[#14820](https://github.com/ai-dynamo/dynamo/pull/14820) use root cache for user overrides with a group |
+
+---
+
+Reach me: [bli314159@gmail.com](mailto:bli314159@gmail.com)
