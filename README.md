@@ -2,11 +2,13 @@
 
 Infra platform engineer in the SF Bay Area, working on Kubernetes and large-scale data infrastructure at Amplitude.
 Outside work I contribute to open-source LLM inference serving, mostly the KV-aware router and multimodal data path in NVIDIA Dynamo.
+
 M.S. ECE, Carnegie Mellon · undergrad at UIUC.
 
 #### Open source
 
 **[NVIDIA Dynamo](https://github.com/ai-dynamo/dynamo)**: datacenter-scale distributed inference serving framework
+
 10 merged PRs · credited in the [v1.6.0](https://docs.nvidia.com/dynamo/reference/releases/v1-6-0#open-source-contributions-and-new-contributors) (new contributor) and [v1.7.0](https://docs.nvidia.com/dynamo/reference/releases/v1-7-0#open-source-contributions-and-new-contributors) GA release notes
 
 | Area | Merged PRs |
