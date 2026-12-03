@@ -18,10 +18,6 @@ M.S. ECE, Carnegie Mellon · undergrad at UIUC.
 | **Embedding cache** | [#15497](https://github.com/ai-dynamo/dynamo/pull/15497) avoid scanning all keys during embedding admission |
 | **Operator / container** | [#14922](https://github.com/ai-dynamo/dynamo/pull/14922) discover pull secrets for init containers<br>[#14820](https://github.com/ai-dynamo/dynamo/pull/14820) use root cache for user overrides with a group |
 
-#### Stack
-
-Python · Go · Rust · Kubernetes (GKE, EKS, Karpenter) · Terraform / Terragrunt / OpenTofu
-
 ---
 
 Day-job and other open-source work: [@bojiang3](https://github.com/bojiang3) · [bojiangli.com](https://bojiangli.com)
