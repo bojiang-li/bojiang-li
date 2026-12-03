@@ -4,7 +4,7 @@
 
 Infra platform engineer in the SF Bay Area, working on Kubernetes and large-scale data infrastructure.
 Outside work I contribute to open-source LLM inference engines and serving stacks: **vLLM**, **SGLang**, **NVIDIA Dynamo** and **llm-d**.
-Lately most of my time goes into the vLLM community, especially the [Local AI SIG](https://discuss.vllm.ai/t/help-build-the-local-ai-community-in-vllm/3131): running vLLM well on DGX Spark and RTX-class GPUs.
+Lately most of my time goes into the vLLM community, especially the [Local AI SIG](https://discuss.vllm.ai/t/help-build-the-local-ai-community-in-vllm/3131): running vLLM well on DGX Spark and RTX-class GPUs, tested on my own dual-Spark setup.
 
 M.S. ECE, Carnegie Mellon · undergrad at UIUC.
 
