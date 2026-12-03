@@ -1,6 +1,6 @@
 ### Hi, I'm Bojiang
 
-Infra platform engineer in the SF Bay Area, working on Kubernetes and large-scale data infrastructure at Amplitude.
+Infra platform engineer in the SF Bay Area, working on Kubernetes and large-scale data infrastructure
 Outside work I contribute to open-source LLM inference serving, mostly the KV-aware router and multimodal data path in NVIDIA Dynamo.
 
 M.S. ECE, Carnegie Mellon · undergrad at UIUC.
