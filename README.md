@@ -41,6 +41,11 @@ Merged PRs&nbsp; <a href="https://github.com/search?q=org%3Avllm-project+author%
 
 **[llm-d](https://github.com/llm-d)**: router, modelservice, inference-sim and autoscaling, including typed SGLang KV-event decoding, KV-event cold replay, endpoint-subset caching and Helm chart fixes ([all PRs](https://github.com/search?q=org%3Allm-d+org%3Allm-d-incubation+author%3Abojiang-li+is%3Apr+is%3Amerged&type=pullrequests))
 
+
+#### Projects
+
+**[muse-spark-h200-kernels](https://github.com/bojiang-li/muse-spark-h200-kernels)**: my kernels for the Muse Spark Open Kernel Challenge (Meta × Paradigm) on one H200. The decode layer runs 1.33× faster than SGLang's own kernels; a CUDA decode-attention kernel for a paged FP8 KV cache reaches ~3.1 TB/s at 80K context.
+
 ---
 
 Reach me: [bli314159@gmail.com](mailto:bli314159@gmail.com)
